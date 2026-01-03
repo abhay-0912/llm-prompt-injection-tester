@@ -1,0 +1,4 @@
+[project]
+name = "llm-prompt-injection-tester"
+version = "0.1.0"
+description = "Security testing framework for LLM prompt injection vulnerabilities"
