@@ -134,6 +134,7 @@ The report includes:
 - Evidence excerpts
 - Risk scores
 - Confidence values
+- Regression analysis (optional)
 
 Designed for CI, audits, and downstream analysis.
 
